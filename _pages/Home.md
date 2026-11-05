@@ -76,7 +76,7 @@ M.S. in Finance, University of British Columbia, 2020
 
 M.A. in Economics,  Duke University, 2016
 
-B.S. in Finance (minor in Statistics), National Chengchi University, 2009 - 2013
+B.S. in Finance (minor in Statistics), National Chengchi University, 2013
 
 --- 
 
