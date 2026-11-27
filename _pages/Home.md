@@ -110,7 +110,9 @@ Management Accounting (ACCT 5210), University of Utah, 2023 & 2025
 Certified Management Accountant (CMA)
 
 ---
-/* ### Misc */
+<!-- 
+###Misc 
 
-/*Academic Genealogy: Merton Miller &rarr; Eugene Fama &rarr; Ross Watts &rarr; Richard Sloan &rarr; Scott Richardson &rarr; Atif Ellahie &rarr; Ching-Chuan Wang */
+/*Academic Genealogy: Merton Miller &rarr; Eugene Fama &rarr; Ross Watts &rarr; Richard Sloan &rarr; Scott Richardson &rarr; Atif Ellahie &rarr; Ching-Chuan Wang 
+-->
 
